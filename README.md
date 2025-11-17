@@ -1,4 +1,4 @@
-#todo-list
+# todo-list
 
 This is a desktop task manager built with Java/JavaFX, utilizing MySQL database.
 
